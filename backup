@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# 简短的备份命令别名
+# 使用: ./backup [标签]
+
+exec ./backup_to_github.sh "$@"
+
